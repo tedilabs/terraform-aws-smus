@@ -24,7 +24,7 @@ module "execution_role" {
   count = var.default_execution_role.enabled ? 1 : 0
 
   source  = "tedilabs/account/aws//modules/iam-role"
-  version = "~> 0.34.0"
+  version = "~> 0.35.0"
 
   name = coalesce(
     var.default_execution_role.name,
@@ -96,7 +96,7 @@ module "service_role" {
   count = var.default_service_role.enabled ? 1 : 0
 
   source  = "tedilabs/account/aws//modules/iam-role"
-  version = "~> 0.34.0"
+  version = "~> 0.35.0"
 
   name = coalesce(
     var.default_service_role.name,
