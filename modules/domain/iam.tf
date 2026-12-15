@@ -21,10 +21,10 @@ locals {
 # INFO: Equivalent to the `AmazonSageMakerDomainExecution` role which is created by
 # the SageMaker Unified Studio console.
 module "execution_role" {
-  count = var.default_execution_role.enabled ? 1 : 0
-
   source  = "tedilabs/account/aws//modules/iam-role"
   version = "~> 0.35.0"
+
+  count = var.default_execution_role.enabled ? 1 : 0
 
   name = coalesce(
     var.default_execution_role.name,
@@ -93,10 +93,10 @@ module "execution_role" {
 # INFO: Equivalent to the `AmazonSageMakerDomainService` role which is created by
 # the SageMaker Unified Studio console.
 module "service_role" {
-  count = var.default_service_role.enabled ? 1 : 0
-
   source  = "tedilabs/account/aws//modules/iam-role"
   version = "~> 0.35.0"
+
+  count = var.default_service_role.enabled ? 1 : 0
 
   name = coalesce(
     var.default_service_role.name,
