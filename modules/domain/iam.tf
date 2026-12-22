@@ -22,7 +22,7 @@ locals {
 # the SageMaker Unified Studio console.
 module "execution_role" {
   source  = "tedilabs/account/aws//modules/iam-role"
-  version = "~> 0.35.0"
+  version = "~> 0.37.0"
 
   count = var.default_execution_role.enabled ? 1 : 0
 
@@ -94,7 +94,7 @@ module "execution_role" {
 # the SageMaker Unified Studio console.
 module "service_role" {
   source  = "tedilabs/account/aws//modules/iam-role"
-  version = "~> 0.35.0"
+  version = "~> 0.37.0"
 
   count = var.default_service_role.enabled ? 1 : 0
 
